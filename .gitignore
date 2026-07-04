@@ -1,1 +1,18 @@
-node_modules
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Azurite emulator state
+__azurite_db_*.json
+__blobstorage__/
+__queuestorage__/
+AzuriteConfig
+
+# .NET build output
+bin/
+obj/
+
+# Secrets / local config
+local.settings.json
+*.env
+.env.local
